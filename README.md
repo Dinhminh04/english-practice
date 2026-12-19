@@ -146,7 +146,7 @@ docker compose down -v     # also delete the database and uploaded files
    ```bash
    cd english-practice-backend
    npm install
-   npm run dev        # http://localhost:5000
+   npm run dev       
    ```
 
 3. Start the frontend in a new terminal:
@@ -155,7 +155,7 @@ docker compose down -v     # also delete the database and uploaded files
    cd english-practice-frontend
    cp .env.example .env
    npm install
-   npm start          # http://localhost:3000
+   npm start        
    ```
 
 Set `DB_PORT` in the backend `.env` if MySQL does not use port 3306.
